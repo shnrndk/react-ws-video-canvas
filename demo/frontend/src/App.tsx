@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { SocketVisionView } from 'socket-vision-react'
+import { SocketVisionView } from 'react-ws-video-canvas'
 
 function App() {
     const [lastClick, setLastClick] = useState<{ x: number, y: number } | null>(null)

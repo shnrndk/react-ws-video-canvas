@@ -11,7 +11,7 @@
     "dependencies": {
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
-        "socket-vision-react": "file:../../react"
+        "react-ws-video-canvas": "file:../../react-ws-video-canvas"
     },
     "devDependencies": {
         "@types/react": "^18.2.0",

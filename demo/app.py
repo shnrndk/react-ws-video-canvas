@@ -6,9 +6,9 @@ import sys
 import os
 
 # Ensure we can import the local package
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../python')))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../backend')))
 
-from socket_vision.core import Streamer
+from cv_ws_streamer.core import Streamer
 
 app = FastAPI()
 streamer = Streamer(jpeg_quality=60)
